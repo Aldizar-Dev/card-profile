@@ -1,0 +1,96 @@
+:root {
+    --primary:  #e8e8ee;
+    --bg:  #c5c5cc;
+    --bg-img: #ffffff;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Popins", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--primary);
+}
+
+/* card */
+.card {
+    width: 280px;
+    padding: 30px 20px;
+    border-radius: 25px;
+    text-align: center;
+    background: var(--primary);
+    box-shadow: 8px 8px 16px var(--bg), -8px -8px 16px var(--bg-img);
+}
+
+/* foto prifile */
+.card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    padding: 5px;
+    background: var(--primary);
+    box-shadow: 5px 5px 10px var(--bg), -5px -5px 10px var(--bg-img);
+}
+
+.card h2 {
+    font-size: 1.2rem;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* social icon */
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.social a {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #555;
+    background: var(--primary);
+    box-shadow: 5px 5px 10px var(--bg), -5px -5px 10px var(--bg-img);
+    transition: 0.3s;
+}
+
+.social a:hover {
+    box-shadow: inset 5px 5px 10px var(--bg), inset -5px 10px var(--bg-img);
+    transform: scale(0.95);
+}
+
+/* btn */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    background: var(--primary);
+    box-shadow: 5px 5px 10px var(--bg), -5px -5px 10px var(--bg-img);
+    transition: 0.3s;
+}
+
+.btn:hover {
+     box-shadow: inset 5px 5px 10px var(--bg), inset -5px 10px var(--bg-img);
+}
